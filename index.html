@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لاستر شوشو حمدي — منظفات ومعطرات ومبيدات وتجميل</title>
+<meta name="description" content="أهلاً بك في لاستر شوشو حمدي — الوكيل الدولي لمنتجات لاستر ومارفا. اطلبي بسهولة عن طريق الواتساب.">
+<meta name="theme-color" content="#99CDD8">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#99CDD8; --mint:#DAEBE3; --cream:#FDE8D3; --peach:#F3C3B2; --sage:#CFD6C4; --ink:#657166;
+  --ink-d:#3f4b43; --ink-dd:#2c352f; --white:#fffdfa;
+  --blue-d:#5fa3b2; --peach-d:#e39d87;
+  --r:26px; --shadow:0 14px 40px -16px rgba(101,113,102,.45);
+  --head:"Baloo Bhaijaan 2","Cairo",system-ui,sans-serif; --body:"Cairo",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink-d);background:var(--cream);line-height:1.8;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--blue-d);outline-offset:3px;border-radius:10px}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.35}
+
+/* خلفية متحركة */
+.bg{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,var(--mint) 0%,var(--cream) 38%,#fbe3d8 70%,var(--mint) 100%);background-size:100% 220%;animation:bgmove 18s ease-in-out infinite alternate}
+@keyframes bgmove{to{background-position:0 100%}}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55}
+.b1{width:380px;height:380px;background:var(--blue);top:-80px;right:-80px;animation:drift 16s ease-in-out infinite alternate}
+.b2{width:320px;height:320px;background:var(--peach);top:40%;left:-100px;animation:drift 20s ease-in-out infinite alternate-reverse}
+.b3{width:300px;height:300px;background:var(--sage);bottom:-60px;right:20%;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(40px,60px) scale(1.12)}}
+.bubbles{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.bubbles i{position:absolute;bottom:-60px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9),rgba(153,205,216,.25));border:1px solid rgba(255,255,255,.7);animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) translateX(var(--dx,20px))}}
+
+/* الهيدر */
+.top{position:sticky;top:10px;z-index:50;margin:10px auto 0;max-width:1180px;width:calc(100% - 24px);display:flex;align-items:center;gap:14px;padding:8px 14px;background:rgba(255,253,250,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.8);border-radius:999px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.top.scrolled{box-shadow:0 10px 30px -12px rgba(101,113,102,.6)}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:1.05rem;white-space:nowrap}
+.brand img{width:46px;height:46px;border-radius:50%;box-shadow:0 4px 12px -4px rgba(0,0,0,.3)}
+.brand b{color:var(--ink)}
+.nav{display:flex;gap:4px;margin-inline-start:auto}
+.nav a{padding:6px 14px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.25s}
+.nav a:hover{background:var(--mint);color:var(--ink-dd)}
+.cart-btn{position:relative;display:flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;transition:transform .25s,background .25s}
+.cart-btn:hover{transform:translateY(-2px);background:var(--ink-d)}
+.cart-btn.bump{animation:bump .5s}
+@keyframes bump{30%{transform:scale(1.18) rotate(-4deg)}60%{transform:scale(.95)}}
+.cart-count{min-width:24px;height:24px;display:grid;place-items:center;padding:0 6px;border-radius:99px;background:var(--peach);color:var(--ink-dd);font-size:.8rem;font-weight:800}
+.burger{display:none;width:44px;height:44px;border-radius:50%;background:var(--mint);flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger i{display:block;width:20px;height:2.5px;background:var(--ink-d);border-radius:3px;transition:.3s}
+
+/* الهيرو */
+.hero{max-width:1180px;margin:0 auto;padding:60px 18px 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;min-height:78vh}
+.kicker{display:inline-block;padding:6px 16px;border-radius:99px;background:var(--white);color:var(--ink);font-weight:700;font-size:.95rem;box-shadow:var(--shadow);margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,5.4vw,4rem);font-weight:800;color:var(--ink-dd)}
+.shine{background:linear-gradient(100deg,var(--blue-d),var(--peach-d),var(--ink),var(--blue-d));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;display:inline-block}
+@keyframes shine{to{background-position:-300% 0}}
+.lead{margin:16px 0 24px;font-size:1.12rem;color:var(--ink-d);max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:10px;flex-wrap:wrap;list-style:none;margin-top:26px}
+.trust li{padding:6px 14px;border-radius:99px;background:rgba(255,253,250,.7);font-weight:600;font-size:.92rem}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 28px;border-radius:99px;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s;position:relative;overflow:hidden}
+.btn-primary{background:linear-gradient(135deg,var(--ink),#7d8b7e);color:#fff;box-shadow:0 12px 24px -10px var(--ink)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 28px -10px var(--ink)}
+.btn-primary::after{content:"";position:absolute;top:0;bottom:0;width:60px;left:-80px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sweep 3.6s infinite}
+@keyframes sweep{60%,100%{left:130%}}
+.btn-ghost{background:var(--white);color:var(--ink-d);border:2px solid var(--peach)}
+.btn-ghost:hover{background:var(--peach);transform:translateY(-3px)}
+.btn.small{padding:8px 18px;font-size:.9rem}
+.btn.wide{width:100%}
+.btn.grow{flex:1}
+
+.hero-art{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin-inline:auto;display:grid;place-items:center}
+.logo-wrap{width:58%;aspect-ratio:1;border-radius:50%;box-shadow:0 30px 60px -20px rgba(95,163,178,.7);animation:floaty 6s ease-in-out infinite;z-index:2}
+.logo-wrap img{width:100%;height:100%;object-fit:contain}
+.ring{position:absolute;border-radius:50%;border:2px dashed rgba(101,113,102,.35)}
+.r1{inset:6%;animation:spin 40s linear infinite}
+.r2{inset:-4%;border-color:rgba(243,195,178,.9);animation:spin 60s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{50%{transform:translateY(-14px)}}
+/* المنتجات الطايرة: --rot الميل، غيّري top/bottom/right/left لتحريك المكان */
+.float{position:absolute;width:24%;height:40%;object-fit:contain;transform:rotate(var(--rot));filter:drop-shadow(0 16px 14px rgba(44,53,47,.3));z-index:3;animation:fly-float 5s ease-in-out infinite}
+.f1{top:0;left:-3%;--rot:-10deg}
+.f2{top:-2%;right:-3%;--rot:10deg;animation-delay:-1.2s}
+.f3{bottom:-1%;right:-2%;--rot:12deg;animation-delay:-2.4s}
+.f4{bottom:-1%;left:-3%;--rot:-9deg;animation-delay:-3.6s}
+@keyframes fly-float{50%{transform:translateY(-18px) rotate(calc(var(--rot) * -.4))}}
+
+/* ظهور تدريجي */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* أقسام سريعة */
+.cats{max-width:1180px;margin:10px auto 26px;padding:0 18px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat-card{display:flex;flex-direction:column;align-items:center;gap:2px;padding:20px 10px;border-radius:var(--r);background:var(--white);box-shadow:var(--shadow);transition:transform .3s,background .3s;text-align:center}
+.cat-card span{font-size:2rem;transition:transform .4s}
+.cat-card b{font-family:var(--head);font-size:1.15rem}
+.cat-card small{color:var(--ink)}
+.cat-card:hover{transform:translateY(-6px);background:var(--mint)}
+.cat-card:hover span{transform:scale(1.25) rotate(-8deg)}
+.cat-card:nth-child(2):hover{background:var(--blue)}.cat-card:nth-child(3):hover{background:var(--peach)}.cat-card:nth-child(4):hover{background:var(--sage)}
+
+.searchbar{max-width:560px;margin:0 auto 20px;padding:0 18px;position:relative}
+.searchbar svg{position:absolute;top:50%;right:36px;transform:translateY(-50%);color:var(--ink)}
+.searchbar input{width:100%;padding:14px 50px 14px 20px;border-radius:99px;border:2px solid transparent;background:var(--white);box-shadow:var(--shadow);font:inherit;color:inherit;transition:.25s}
+.searchbar input:focus{outline:0;border-color:var(--blue)}
+
+/* قسم المنتجات */
+.sec{max-width:1180px;margin:0 auto;padding:46px 18px 10px}
+.sec-head{text-align:center;margin-bottom:26px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem);color:var(--ink-dd);display:inline-block;position:relative;padding:0 10px}
+.sec-head h2::after{content:"";position:absolute;inset:auto 0 2px 0;height:14px;background:var(--peach);opacity:.6;border-radius:99px;z-index:-1;transform:scaleX(0);transform-origin:right;transition:transform .9s .2s}
+.sec-head.in h2::after{transform:scaleX(1)}
+.sec-head p{color:var(--ink)}
+.sec[data-cat=pest] h2::after{background:var(--sage)}
+.sec[data-cat=clean] h2::after{background:var(--blue)}
+.sec[data-cat=scent] h2::after{background:var(--peach)}
+.sec[data-cat=beauty] h2::after{background:var(--peach)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:20px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.card:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 24px 44px -18px rgba(101,113,102,.6)}
+.c-img{position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,var(--mint),var(--cream));overflow:hidden;cursor:pointer}
+.c-img img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
+.card:hover .c-img img{transform:scale(1.07)}
+.c-badge{position:absolute;top:10px;right:10px;background:var(--peach);color:var(--ink-dd);font-size:.75rem;font-weight:800;padding:2px 12px;border-radius:99px}
+.c-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.c-name{font-family:var(--head);font-size:1.08rem;color:var(--ink-dd);cursor:pointer;line-height:1.4}
+.c-desc{font-size:.88rem;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.c-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:8px}
+.price{font-family:var(--head);font-weight:800;font-size:1.25rem;color:var(--ink-dd)}
+.price small{font-size:.8rem;font-weight:600;color:var(--ink)}
+.add{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:99px;background:var(--peach);color:var(--ink-dd);font-weight:700;font-size:.9rem;transition:.25s}
+.add:hover{background:var(--peach-d);color:#fff;transform:scale(1.06)}
+.add.done{background:var(--ink);color:#fff}
+
+/* السياسات */
+.policies{max-width:1180px;margin:30px auto 0;padding:50px 18px 40px}
+.pol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pol{padding:28px 22px;background:var(--white);border-radius:var(--r);box-shadow:var(--shadow);text-align:center;transition:transform .3s}
+.pol:hover{transform:translateY(-6px)}
+.pol .ic{width:64px;height:64px;display:grid;place-items:center;margin:0 auto 10px;font-size:1.8rem;border-radius:50%;background:var(--mint)}
+.pol:nth-child(2) .ic{background:var(--peach)}.pol:nth-child(3) .ic{background:var(--blue)}
+.pol h3{margin-bottom:6px;font-size:1.2rem}
+.pol p{font-size:.95rem;color:var(--ink-d)}
+
+.foot{text-align:center;padding:50px 18px 40px;background:linear-gradient(180deg,transparent,var(--blue) 140%);display:flex;flex-direction:column;align-items:center;gap:8px}
+.foot img{border-radius:0;box-shadow:none;background:transparent}
+.foot small{color:var(--ink-d);margin-top:10px}
+.empty{text-align:center;color:var(--ink);padding:24px}
+
+.wa-float{position:fixed;bottom:20px;left:20px;z-index:40;width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 10px 24px -6px rgba(37,211,102,.7);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%,100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+/* المودال */
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:14px}
+.modal[hidden],.lightbox[hidden],.drawer-bg[hidden]{display:none}
+.modal-bg,.drawer-bg{position:absolute;inset:0;background:rgba(44,53,47,.5);backdrop-filter:blur(4px);animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+.modal-box{position:relative;width:min(960px,100%);max-height:92vh;overflow:auto;background:var(--white);border-radius:30px;padding:26px;animation:pop .45s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.94)}}
+.x{position:absolute;top:14px;left:14px;width:40px;height:40px;border-radius:50%;background:var(--mint);font-size:1.6rem;line-height:1;z-index:3;transition:.25s}
+.x:hover{background:var(--peach);transform:rotate(90deg)}
+.m-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px}
+.m-photo{display:flex;flex-direction:column;gap:12px;align-items:center}
+.m-photo img{width:100%;border-radius:22px;background:var(--mint);aspect-ratio:11/18;object-fit:cover;box-shadow:var(--shadow)}
+.m-cat{display:inline-block;background:var(--mint);padding:2px 14px;border-radius:99px;font-weight:700;font-size:.85rem}
+.m-info h2{font-size:1.7rem;margin:6px 0 4px}
+.m-desc{color:var(--ink)}
+.m-price{font-family:var(--head);font-size:1.8rem;font-weight:800;margin:8px 0 4px}
+.m-info h4{margin:16px 0 6px;font-size:1.05rem;color:var(--ink)}
+.m-feat{list-style:none;display:grid;gap:6px}
+.m-feat li{padding:8px 14px;border-radius:16px;background:var(--cream);font-size:.93rem}
+.m-feat li::before{content:"💎 ";font-size:.8rem}
+.m-use{list-style:none;counter-reset:s;display:grid;gap:8px}
+.m-use li{counter-increment:s;display:flex;gap:10px;align-items:flex-start;padding:10px 14px;border-radius:16px;background:var(--mint);font-size:.93rem}
+.m-use li::before{content:counter(s);flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;font-size:.85rem}
+.m-buy{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:20px}
+.m-buy label{flex:1 1 100%;font-weight:700;font-size:.9rem}
+select,input,textarea{width:100%;margin-top:4px;padding:11px 14px;border-radius:16px;border:2px solid var(--sage);background:#fff;font:inherit;color:inherit;transition:.2s}
+select:focus,input:focus,textarea:focus{outline:0;border-color:var(--blue-d)}
+.qty{display:flex;align-items:center;gap:4px;background:var(--cream);border-radius:99px;padding:4px}
+.qty button{width:38px;height:38px;border-radius:50%;background:#fff;font-size:1.3rem;font-weight:800;transition:.2s}
+.qty button:hover{background:var(--peach)}
+.qty output{min-width:34px;text-align:center;font-weight:800}
+.m-extra{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px;padding-top:20px;border-top:2px dashed var(--sage)}
+.m-extra h4{margin-bottom:10px}
+.ph{padding:24px 16px;text-align:center;border-radius:20px;border:2px dashed var(--peach);color:var(--ink);background:var(--cream);font-size:.92rem}
+.rev{padding:12px 16px;border-radius:18px;background:var(--cream);margin-bottom:8px}
+.rev b{display:block}.rev .st{color:#e0a43a;letter-spacing:2px}
+.vid{border-radius:18px;overflow:hidden;margin-bottom:8px;aspect-ratio:16/9;background:#000}
+.vid iframe,.vid video{width:100%;height:100%;border:0}
+
+.lightbox{position:fixed;inset:0;z-index:95;background:rgba(30,36,32,.88);display:grid;place-items:center;padding:16px;overflow:auto}
+.lightbox img{max-height:94vh;width:auto;max-width:100%;border-radius:18px;animation:pop .4s}
+
+/* السلة */
+.drawer-bg{z-index:85;position:fixed}
+.drawer{position:fixed;top:0;bottom:0;left:0;z-index:90;width:min(440px,100%);background:var(--white);display:flex;flex-direction:column;transform:translateX(-105%);transition:transform .45s cubic-bezier(.2,.8,.2,1);border-radius:0 30px 30px 0;box-shadow:20px 0 60px -20px rgba(0,0,0,.35)}
+.drawer.open{transform:none}
+.d-head{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;background:linear-gradient(135deg,var(--blue),var(--mint));border-radius:0 30px 0 0;position:relative}
+.d-head .x{position:static}
+.d-head h3{font-size:1.4rem}
+.d-body{flex:1;overflow:auto;padding:16px 20px}
+.d-body h4{margin:18px 0 6px;color:var(--ink)}
+.d-body form label{display:block;margin-bottom:10px;font-weight:700;font-size:.9rem}
+.d-body form small{font-weight:400;color:var(--ink)}
+.l-item{display:grid;grid-template-columns:58px 1fr auto;gap:10px;align-items:center;padding:10px;border-radius:18px;background:var(--cream);margin-bottom:8px;animation:pop .35s}
+.l-item img{width:58px;height:70px;object-fit:cover;border-radius:12px}
+.l-item b{font-size:.92rem;line-height:1.35;display:block}
+.l-item small{color:var(--ink)}
+.l-ctrl{display:flex;align-items:center;gap:6px;margin-top:4px}
+.l-ctrl button{width:28px;height:28px;border-radius:50%;background:#fff;font-weight:800}
+.l-ctrl button:hover{background:var(--peach)}
+.l-ctrl .rm{width:auto;padding:0 10px;font-size:.78rem;background:transparent;color:#b3564a;font-weight:700}
+.l-price{font-weight:800}
+.d-foot{padding:14px 20px 20px;border-top:2px dashed var(--sage)}
+.tot{display:flex;justify-content:space-between;font-size:1.2rem;font-family:var(--head);font-weight:800}
+.ship-note{display:block;color:var(--ink);margin:2px 0 10px}
+.err{color:#b3403a;font-weight:700;background:#fde4e0;padding:8px 14px;border-radius:14px}
+input.bad,select.bad,textarea.bad{border-color:#d86d62}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);background:var(--ink-dd);color:#fff;padding:12px 24px;border-radius:99px;z-index:120;font-weight:700;transition:transform .4s cubic-bezier(.2,.9,.3,1.3);box-shadow:var(--shadow);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+.fly{position:fixed;z-index:130;width:54px;height:54px;border-radius:50%;object-fit:cover;pointer-events:none;box-shadow:var(--shadow);border:3px solid #fff;transition:transform .8s cubic-bezier(.5,-.2,.7,.9),opacity .8s}
+
+/* موبايل */
+@media(max-width:900px){
+  .nav{position:absolute;top:calc(100% + 8px);right:0;left:0;flex-direction:column;background:var(--white);border-radius:26px;padding:10px;box-shadow:var(--shadow);display:none;margin:0}
+  .nav.open{display:flex;animation:pop .3s}
+  .nav a{padding:12px 16px}
+  .burger{display:flex;margin-inline-start:auto}
+  .cart-btn{margin-inline-start:0}
+  .hero{grid-template-columns:1fr;text-align:center;padding-top:34px;min-height:0}
+  .lead{margin-inline:auto}
+  .hero-cta,.trust{justify-content:center}
+  .hero-art{order:-1;max-width:340px}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .pol-grid{grid-template-columns:1fr}
+  .m-grid,.m-extra{grid-template-columns:1fr}
+  .m-photo img{max-width:300px;aspect-ratio:4/5}
+}
+@media(max-width:560px){
+  .brand span{font-size:.92rem}
+  .cart-label{display:none}
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .c-body{padding:10px 12px 12px}
+  .c-name{font-size:.95rem}
+  .c-desc{display:none}
+  .add{padding:7px 10px;font-size:.8rem}
+  .price{font-size:1.05rem}
+  .drawer{border-radius:0}
+  .modal-box{padding:18px 16px;border-radius:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- خلفية متحركة -->
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+<div class="bubbles" id="bubbles" aria-hidden="true"></div>
+
+<!-- الهيدر -->
+<header class="top" id="top">
+  <a class="brand" href="#home" aria-label="لاستر شوشو حمدي">
+    <img src="assets/logo.png" alt="شعار لاستر شوشو حمدي" width="46" height="46">
+    <span>لاستر <b>شوشو حمدي</b></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#pest">المبيدات</a>
+    <a href="#clean">المنظفات</a>
+    <a href="#scent">المعطرات</a>
+    <a href="#beauty">التجميل</a>
+    <a href="#policies">السياسات</a>
+  </nav>
+  <button class="cart-btn" id="openCart" aria-label="فتح سلة الطلب">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+    <span class="cart-label">طلبي</span>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+  <button class="burger" id="burger" aria-label="القائمة"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<!-- الهيرو -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="kicker reveal">✨ الوكيل الدولي لمنتجات لاستر ومارفا</p>
+    <h1 class="reveal">أهلاً بك في <span class="shine">لاستر شوشو حمدي</span></h1>
+    <p class="lead reveal">لأن راحتك ونظافة بيتك تستحق الأفضل — مبيدات آمنة، منظفات لامعة، معطرات بتدوم، وتجميل أورجانيك بلمسة بناتي. اختاري اللي يعجبك واطلبي في دقيقة على الواتساب 💌</p>
+    <div class="hero-cta reveal">
+      <a class="btn btn-primary" href="#scent">تسوّقي دلوقتي</a>
+      <a class="btn btn-ghost" href="#policies">سياسات الشراء</a>
+    </div>
+    <ul class="trust reveal">
+      <li>🌸 منتجات أصلية</li>
+      <li>🚚 توصيل لكل المحافظات</li>
+      <li>💬 طلب بسهولة واتساب</li>
+    </ul>
+  </div>
+  <div class="hero-art reveal" aria-hidden="true">
+    <div class="ring r1"></div><div class="ring r2"></div>
+    <div class="logo-wrap"><img src="assets/f1-custom.png" alt=""></div>
+   <img class="float f1" src="assets/hero1.webp" alt="">
+    <img class="float f2" src="assets/hero2.webp" alt="">
+    <img class="float f3" src="assets/hero3.webp" alt="">
+    <img class="float f4" src="assets/hero4.webp" alt="">
+  </div>
+</section>
+
+<!-- كاتيجوري سريع -->
+<section class="cats" aria-label="الأقسام">
+  <a class="cat-card reveal" href="#pest"><span>🌿</span><b>المبيدات</b><small id="n-pest"></small></a>
+  <a class="cat-card reveal" href="#clean"><span>✨</span><b>المنظفات</b><small id="n-clean"></small></a>
+  <a class="cat-card reveal" href="#scent"><span>🌸</span><b>المعطرات</b><small id="n-scent"></small></a>
+  <a class="cat-card reveal" href="#beauty"><span>💗</span><b>التجميل</b><small id="n-beauty"></small></a>
+</section>
+
+<div class="searchbar">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+  <input id="search" type="search" placeholder="دوري على منتج… (مثلاً: شامبو، معطر، رش)" autocomplete="off">
+</div>
+
+<!-- الأقسام بتتولد من JS -->
+<div id="sections"></div>
+<p class="empty" id="noResults" hidden>مفيش منتجات بالاسم ده 🌷 جربي كلمة تانية.</p>
+
+<!-- السياسات -->
+<section class="policies" id="policies">
+  <div class="sec-head reveal"><h2>اطمّني معانا 💕</h2><p>سياسات سريعة وواضحة</p></div>
+  <div class="pol-grid">
+    <article class="pol reveal"><div class="ic">🚚</div><h3>التوصيل</h3><p id="polShip"></p></article>
+    <article class="pol reveal"><div class="ic">🔄</div><h3>الاستبدال والاسترجاع</h3><p id="polReturn"></p></article>
+    <article class="pol reveal"><div class="ic">💳</div><h3>طرق الدفع</h3><p id="polPay"></p></article>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="assets/logo.png" alt="" width="64" height="64">
+  <h3>لاستر شوشو حمدي</h3>
+  <p>الوكيل الدولي — خليك في المضمون، خليك مع لاستر</p>
+  <a class="btn btn-primary" id="footWa" target="_blank" rel="noopener">تواصلي معانا على واتساب</a>
+  <small>© <span id="yr"></span> لاستر شوشو حمدي — جميع الحقوق محفوظة</small>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100-.7.800-.8 1-.3.200-.6.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.800 11.900 11.900 0 0 0 4.600 4c2.200.9 2.200.6 2.600.6a2.200 2.200 0 0 0 1.500-1.100 1.800 1.800 0 0 0 .1-1.100c0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<!-- مودال المنتج -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="x" data-close aria-label="إغلاق">×</button>
+    <div class="m-grid">
+      <div class="m-photo">
+        <img id="mImg" alt="">
+        <button class="btn btn-ghost small" id="mCardBtn" type="button">عرض بطاقة المنتج كاملة 🔍</button>
+      </div>
+      <div class="m-info">
+        <span class="m-cat" id="mCat"></span>
+        <h2 id="mTitle"></h2>
+        <p class="m-desc" id="mDesc"></p>
+        <div class="m-price" id="mPrice"></div>
+
+        <h4>💎 المميزات</h4>
+        <ul class="m-feat" id="mFeat"></ul>
+
+        <h4>⚙️ طريقة الاستخدام</h4>
+        <ol class="m-use" id="mUse"></ol>
+
+        <div class="m-buy">
+          <label id="mOptWrap" hidden>الاختيار / الريحة
+            <select id="mOpt"></select>
+          </label>
+          <div class="qty" aria-label="الكمية">
+            <button type="button" id="mMinus" aria-label="أقل">−</button>
+            <output id="mQty">1</output>
+            <button type="button" id="mPlus" aria-label="أكثر">+</button>
+          </div>
+          <button class="btn btn-primary grow" id="mAdd" type="button">أضف للطلب 🛍️</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="m-extra">
+      <section>
+        <h4>⭐ تقييمات العميلات</h4>
+        <div id="mReviews"></div>
+      </section>
+      <section>
+        <h4>🎬 فيديوهات المنتج</h4>
+        <div id="mVideos"></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- عرض البطاقة الكاملة -->
+<div class="lightbox" id="lightbox" hidden><button class="x" data-lclose aria-label="إغلاق">×</button><img id="lbImg" alt=""></div>
+
+<!-- السلة -->
+<div class="drawer-bg" id="drawerBg" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="سلة الطلب">
+  <div class="d-head"><h3>طلبي 🛍️</h3><button class="x" id="closeCart" aria-label="إغلاق">×</button></div>
+
+  <div class="d-body">
+    <div id="cartList"></div>
+    <p class="empty" id="cartEmpty">سلتك فاضية لسه 🌷<br>اختاري منتجاتك وأضيفيها هنا.</p>
+
+    <form id="orderForm" novalidate>
+      <h4>بياناتك</h4>
+      <label>الاسم بالكامل
+        <input name="name" required autocomplete="name" placeholder="مثال: سارة أحمد">
+      </label>
+      <label>رقم الموبايل (عليه واتساب)
+        <input name="phone" required inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" maxlength="14">
+      </label>
+      <label>المحافظة
+        <select name="gov" required><option value="">اختاري المحافظة</option></select>
+      </label>
+      <label>العنوان بالتفصيل
+        <textarea name="addr" rows="2" required placeholder="الشارع، رقم العمارة، الدور، الشقة"></textarea>
+      </label>
+      <label>علامة مميزة <small>(اختياري)</small>
+        <input name="landmark" placeholder="مثال: جنب مسجد / صيدلية …">
+      </label>
+      <label>ملاحظات <small>(اختياري)</small>
+        <input name="note" placeholder="أي حاجة تحبي نعرفها">
+      </label>
+      <p class="err" id="formErr" role="alert" hidden></p>
+    </form>
+  </div>
+
+  <div class="d-foot">
+    <div class="tot"><span>الإجمالي</span><b id="cartTotal">0 جنيه</b></div>
+    <small class="ship-note">الإجمالي بدون الشحن — بنأكد تكلفته معاكي على الواتساب.</small>
+    <button class="btn btn-primary wide" id="sendOrder" type="button">اطلب الآن 💌</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   إعدادات المتجر — عدّلي هنا بس
+   ============================================================ */
+const CONFIG = {
+  // رقم الواتساب بصيغة دولية بدون + (مصر = 20 ثم الرقم بدون الصفر)
+  whatsapp: "201276406647",
+  whatsappDisplay: "01276406647",
+
+  // السياسات (غيّري الكلام براحتك)
+  policies: {
+    shipping: "التوصيل لكل محافظات مصر خلال 2–4 أيام عمل. تكلفة الشحن بتتحدد حسب المحافظة وبنأكدها معاكي على الواتساب قبل التجهيز. (شحن مجاني على الطلبات الكبيرة — اسألي عن العروض).",
+    returns: "لو وصلك منتج بيه عيب تصنيع أو غير المطلوب، نستبدله أو نرجّع لك فلوسك خلال 14 يوم من الاستلام بشرط إن المنتج مقفول وفي حالته الأصلية.",
+    payment: "الدفع بـ فودافون كاش أو إنستاباي على نفس رقم الواتساب 01276406647، وكمان متاح الدفع عند الاستلام بعد تأكيد الطلب."
+  },
+
+  governorates: ["القاهرة","الجيزة","الإسكندرية","القليوبية","الشرقية","الدقهلية","البحيرة","الغربية","المنوفية","كفر الشيخ","دمياط","بورسعيد","الإسماعيلية","السويس","شمال سيناء","جنوب سيناء","الفيوم","بني سويف","المنيا","أسيوط","سوهاج","قنا","الأقصر","أسوان","البحر الأحمر","الوادي الجديد","مطروح"]
+};
+</script>
+<script>
+/* ============================================================
+   بيانات المنتجات — لاستر شوشو حمدي
+   كل منتج: id (رقم صفحته في الكتالوج) | cat | name | price | desc | features | usage
+   - options: اختيارات (ريحة / نوع) بتظهر للعميل
+   - reviews: ضيف تقييمات هنا بالشكل ده:
+       { name: "اسم العميلة", stars: 5, text: "كلام التقييم" }
+   - videos: ضيف روابط فيديو (يوتيوب embed أو ملف mp4) هنا:
+       "https://www.youtube.com/embed/XXXX"  أو  "videos/clip1.mp4"
+   الصور: assets/products/p{id}.webp  (صورة المنتج)
+          assets/cards/p{id}.webp     (بطاقة المنتج الكاملة)
+   ============================================================ */
+
+const CATEGORIES = [
+  { key: "pest",    title: "المبيدات",  sub: "راحة وأمان في بيتك من الحشرات", emoji: "🌿" },
+  { key: "clean",   title: "المنظفات",  sub: "نظافة لامعة في كل ركن",          emoji: "✨" },
+  { key: "scent",   title: "المعطرات",  sub: "ريحة تفرّح البيت وتدوم",         emoji: "🌸" },
+  { key: "beauty",  title: "التجميل — مارفا", sub: "جمالك أورجانيك مع مارفا",  emoji: "💗" }
+];
+
+const PRODUCTS = [
+/* ================= المبيدات ================= */
+{ id: 8, cat: "pest", name: "مكس النمل والصراصير", price: 135,
+  desc: "مبيد فعّال يقضي بسرعة على النمل والصراصير.",
+  features: ["نتيجة مضمونة وسريعة", "بدون رائحة مزعجة", "آمن على الأطفال"],
+  usage: ["يُرش في الأركان والشقوق وخلف الأجهزة ويُترك ليعمل بفعالية."] },
+{ id: 9, cat: "pest", name: "رش العتة", price: 135,
+  desc: "الحل الفعال للتخلص من العتة وحماية الملابس والمفروشات.",
+  features: ["يقضي نهائيًا على العتة ويمنع عودتها", "آمن بعد الجفاف على الأطفال والحيوانات الأليفة", "بدون رائحة مزعجة"],
+  usage: ["يُرش داخل الدواليب وعلى الملابس المخزنة والمفروشات، ويُترك ليعمل بفعالية."] },
+{ id: 10, cat: "pest", name: "رش السوس", price: 135,
+  desc: "فعال ضد جميع أنواع السوس: الخشب والبقوليات والحبوب.",
+  features: ["يقضي على سوس الأخشاب ويحمي الأثاث من التلف", "يوقف انتشار السوس في البقوليات والحبوب", "آمن تمامًا وبدون رائحة"],
+  usage: ["لسوس الخشب: املأي الثقوب بالرش ثم رشي القطعة كاملة، ويكرر بعد أسبوعين للحالات الشديدة.", "لسوس البقوليات: تخلصي من الفاسد ثم رش دولاب المطبخ وحوله، ويكرر على فترات حتى انتهاء المشكلة.", "لا يُمسح المكان قبل 3 أيام لضمان أفضل نتيجة."] },
+{ id: 11, cat: "pest", name: "رش القراد", price: 135,
+  desc: "يقضي على القراد والبيض من أول استخدام.",
+  features: ["آمن على الكلاب عند الاستخدام بالطريقة الصحيحة", "فعال في رش البيوت والحدائق والأماكن المشجرة", "يمنع العودة ويعطي حماية ممتدة"],
+  usage: ["للكلاب: يُرش جسم الكلب عكس الشعر، مرتين أسبوعيًا لقتل البيض والأفراد.", "للمكان: أزال الطوب والأخشاب والرمال التي يختبئ فيها القراد، ورُش الأشجار والأرضيات جيدًا.", "يُترك المكان ليوم للتهوية ويكرر مرتين أسبوعيًا."] },
+{ id: 12, cat: "pest", name: "رش السمكة الفضية", price: 135,
+  desc: "مع لاستر... حماية تدوم ونظافة مضمونة من السمكة الفضية.",
+  features: ["يقضي بفعالية على السمكة الفضية ويمنع عودتها", "آمن بعد الجفاف على الأطفال والحيوانات الأليفة", "بدون رائحة مزعجة"],
+  usage: ["يُرش في الأركان وتحت الأثاث وخلف الأجهزة والأماكن الرطبة ويُترك ليعمل بفعالية."] },
+{ id: 13, cat: "pest", name: "رش العنكبوت", price: 135,
+  desc: "الحل الفعّال للتخلص من العناكب وشبكاتها نهائيًا.",
+  features: ["يقضي على العناكب بفعالية 100%", "آمن على الأطفال والحيوانات الأليفة", "بدون رائحة مزعجة"],
+  usage: ["يُرش في الأركان وخلف الأبواب والشبابيك وحول الأسقف.", "يُترك 3 أيام قبل المسح للحصول على أفضل نتيجة."] },
+{ id: 14, cat: "pest", name: "مبيد البق", price: 140,
+  desc: "تخلصي من البق بلا رجعة بتركيبة علاجية متخصصة.",
+  features: ["تركيبة علاجية للقضاء على البق نهائيًا", "يقضي على الحشرة سريعة التكاثر ويمنع عودتها", "آمن وسهل الاستخدام داخل الغرف والمفروشات"],
+  usage: ["يُرش على الغرفة بالكامل: الأخشاب، المراتب، المفروشات، الملابس، السجاد والأركان.", "تُغلق الغرفة ساعة بعد الرش.", "يُكرر 3 مرات، مرة كل أسبوع، لأفضل نتيجة."] },
+{ id: 15, cat: "pest", name: "الرش العام", price: 155,
+  desc: "مبيد مركز للحماية من كل أنواع الحشرات الزاحفة.",
+  features: ["تركيبة قوية بنتيجة سريعة وأثر طويل", "آمن بعد الجفاف على الأطفال والحيوانات الأليفة", "حماية ونظافة تدوم"],
+  usage: ["يُرش في الزوايا والشبابيك وأماكن تواجد الحشرات ويُترك ليعمل بفعالية."] },
+{ id: 16, cat: "pest", name: "رش الذباب والهاموش", price: 95,
+  desc: "تركيبة فعالة تقضي على الذباب والناموس والهاموش بسرعة وأثر يدوم حتى 4 أيام.",
+  features: ["حماية كاملة ونتيجة مضمونة من أول استخدام", "بدون رائحة مزعجة", "آمن على الأطفال ومرضى الحساسية"],
+  usage: ["يُرش على سلك الشبابيك أو البلكونة بعد رج العبوة جيدًا، مع غلق الشيش وتركه يجف ثم فتحه."] },
+{ id: 17, cat: "pest", name: "رش الناموس", price: 95,
+  desc: "ودّعي إزعاج الناموس نهائيًا.",
+  features: ["آمن تمامًا على الأطفال والحوامل ومرضى الحساسية", "بدون رائحة مزعجة", "فعّال وسريع المفعول"],
+  usage: ["يُرج جيدًا قبل الاستخدام.", "يُرش في الغرفة أو على الشبابيك والسلك ويُترك ليعمل بفعالية."] },
+{ id: 18, cat: "pest", name: "رش الأبراص", price: 100,
+  desc: "مبيد قوي بتركيبة فعالة للقضاء على الأبراص نهائيًا.",
+  features: ["فعّال وسريع المفعول", "يقضي على الأبراص من أول استخدام", "أمانك يبدأ من أول رشة"],
+  usage: ["رُجي العبوة جيدًا قبل الاستخدام.", "يُرش على الحوائط ومسارات الأبراص وحول الشبابيك من الداخل والخارج."] },
+{ id: 19, cat: "pest", name: "جل الأبراص", price: 100,
+  desc: "الطعم الفعال للتخلص من الأبراص نهائيًا.",
+  features: ["حل سريع وآمن للتخلص من الأبراص", "آمن تمامًا وبدون رائحة", "يجذب الأبراص ويقضي عليها فورًا"],
+  usage: ["يوضع في الثلاجة ساعتين قبل الاستعمال.", "يُوزع على شكل نقاط صغيرة على الحوائط بارتفاع متر وعلى فواصل السيراميك وجوانب المكان."] },
+{ id: 20, cat: "pest", name: "عجينة الفئران", price: 55,
+  desc: "الحل السحري والنهائي للتخلص من الفئران.",
+  features: ["فعالة وسريعة: الفأر يموت خلال يومين فقط", "يموت خارج المنزل لتفادي الروائح", "نتائج مضمونة وآمنة عند الاستخدام الصحيح"],
+  usage: ["توزع العجينة داخل الكيس دون لمس مباشر باستخدام قفازات.", "توضع في أماكن مرور الفئران وأركان البيت."] },
+
+/* ================= المنظفات ================= */
+{ id: 21, cat: "clean", name: "منظف الأفران والدهون", price: 115, size: "600 مل",
+  desc: "الحل الأقوى لإزالة أصعب الدهون المتراكمة بسهولة وبدون مجهود.",
+  features: ["يذيب الدهون سريعًا من البوتاجاز والشفاط والحلل والطاسات", "يمنح لمعان وبريق مع الغسيل بالماء", "فعال حتى مع الدهون العنيدة بعد النقع"],
+  usage: ["ارتدي قفازات، رشي على السطح وسيبيه 5 دقائق ثم امسحي بفوطة.", "للدهون الصعبة: سخنيه أو انقعيه مع ماء ساخن والقليل من المنظف.", "اشطفي جيدًا بالماء بعد التنظيف."] },
+{ id: 22, cat: "clean", name: "منظف الحمامات", price: 115,
+  desc: "تنظيف عميق ولمعان فوري للحمامات.",
+  features: ["يزيل الكلس والجير والصدأ وترسبات الماء", "يلمع الخلاطات والحنفيات بمنتهى السهولة", "يقضي على أصعب البقع والأوساخ بسرعة"],
+  usage: ["يُرش على الأسطح ويُترك دقيقة واحدة فقط.", "يُنظف بليفة مبللة.", "لا يُترك على الحنفيات أو الاستانلس أكثر من دقيقة."] },
+{ id: 23, cat: "clean", name: "مزيل الدهون الخفيف", price: 95, size: "600 مل",
+  desc: "يزيل الدهون اليومية بسرعة وسهولة.",
+  features: ["يزيل الدهون اليومية بسرعة وسهولة", "آمن على كل أنواع المطابخ: خشب، ألوميتال، سيراميك، جرانيت، تيفال، بلاستيك", "آمن تمامًا على اليدين ويحافظ على نعومتها"],
+  usage: ["ضيفي 3 غطا في طبق (بدون تخفيف).", "امسحي بسفنجة مبللة مكان الدهون.", "اتركيه 15 دقيقة.", "ادعكي بخفة ثم امسحي بفوطة مبللة ومعصورة."] },
+{ id: 24, cat: "clean", name: "منظف الأرضيات 1×4 — لتر", price: 145, size: "لتر",
+  desc: "النظافة، اللمعان، التعقيم، والريحة الحلوة في خطوة واحدة.",
+  features: ["مركز: غطا واحد يكفي لمسح الأرضية كلها", "لمعان ومعطر منعش", "تنظيف قوي وتعقيم فعال"],
+  usage: ["أضيفي غطا واحد من المنظف إلى جردل ماء.", "امسحي الأرضية باستخدام الشرشوبة أو الممسحة.", "اتركيها تجف طبيعيًا من غير شطف."] },
+{ id: 25, cat: "clean", name: "منظف الأرضيات 1×4 — 600 مل", price: 95, size: "600 مل",
+  desc: "نفس قوة منظف الأرضيات 1×4 في عبوة اقتصادية.",
+  features: ["مركز: غطا واحد يكفي لمسح الأرضية كلها", "لمعان ومعطر منعش", "تنظيف قوي وتعقيم فعال"],
+  usage: ["أضيفي غطا واحد من المنظف إلى جردل ماء.", "امسحي الأرضية باستخدام الشرشوبة أو الممسحة.", "اتركيها تجف طبيعيًا من غير شطف."] },
+{ id: 26, cat: "clean", name: "شامبو المفروشات والسجاد — لتر", price: 135, size: "لتر",
+  desc: "بينضف المفروشات والسجاد ويخليهم منورين من غير مجهود.",
+  features: ["ينظف السجاد والمفروشات بعمق", "يزيل الأوساخ والدهون والبقع الخفيفة", "يُفضل استخدامه مع مزيل البقع من لاستر"],
+  usage: ["يُخلط لتر مياه + فنجان شامبو + نص فنجان مزيل بقع.", "يُدعك بالرغوة ثم يُمسح بفوطة مبللة ومعصورة جيدًا.", "للبقع العنيدة جدًا: استعملي مزيل البقع مباشر بفرشة أسنان ثم كملي بشامبو المفروشات."] },
+{ id: 27, cat: "clean", name: "شامبو المفروشات والسجاد — 600 مل", price: 85, size: "600 مل",
+  desc: "تنظيف عميق للسجاد والمفروشات في عبوة اقتصادية.",
+  features: ["ينظف السجاد والمفروشات بعمق", "يزيل الأوساخ والدهون والبقع الخفيفة", "يُفضل استخدامه مع مزيل البقع من لاستر"],
+  usage: ["يُخلط لتر مياه + فنجان شامبو + نص فنجان مزيل بقع.", "يُدعك بالرغوة ثم يُمسح بفوطة مبللة ومعصورة جيدًا.", "للبقع العنيدة جدًا: استعملي مزيل البقع مباشر بفرشة أسنان ثم كملي بشامبو المفروشات."] },
+{ id: 28, cat: "clean", name: "مزيل بقع المفروشات", price: 75, size: "250 مل",
+  desc: "متخصص للبقع العنيدة والصعبة.",
+  features: ["متخصص للبقع العنيدة والصعبة", "آمن على الأقمشة ويحافظ على الألوان", "مناسب للاستخدام منفرد أو مع شامبو المفروشات"],
+  usage: ["ضعي نقطة صغيرة على فرشة أسنان أو إسفنجة.", "ادعكي البقعة بحركة دائرية.", "امسحي بفوطة مبللة ومعصورة جيدًا."] },
+{ id: 29, cat: "clean", name: "مزيل بقع الملابس", price: 75, size: "120 مل",
+  desc: "بيشيل أصعب وأعند البقع من أول استخدام.",
+  features: ["يزيل بقع الزيت والشاي والقهوة والحبر", "آمن على جميع الأقمشة والألوان ومش بيبهت", "يوفر وقتك ومجهودك من غير دعك ولا تكرار غسيل"],
+  usage: ["حطي كمية صغيرة مباشرة على مكان البقعة.", "سيبيه من 5 لـ 10 دقايق فقط.", "اشطفي بالميّة واغسلي القطعة عادي في الغسالة أو على إيدك."] },
+{ id: 30, cat: "clean", name: "مبيض الغسيل", price: 125,
+  desc: "السر اللي هيخلي الأبيض عندك ينور من تاني.",
+  features: ["مناسب لكل الغسالات العادي والأوتوماتيك", "بياض ناصع يدوم للهووم والفوط والملايات", "يحافظ على الأنسجة"],
+  usage: ["أضيفي ملعقة على كل كيلو غسيل.", "انقعي الغسيل ساعتين.", "حطيه في الغسالة مع ملعقة كمان."] },
+{ id: 31, cat: "clean", name: "المسحوق البلجيكي للألوان", price: 135, size: "1 كجم",
+  desc: "الفرق واضح من أول غسلة.",
+  features: ["بينضف أصعب البقع ونوع واحد ينفع للأبيض والألوان", "بيمنع الغسيل يغمق أو الألوان تبهت", "بيحافظ على غسالتك ويطوّل عمرها"],
+  usage: ["الغسالة 7 كيلو تحتاج 35 جرام بس.", "الكيلو يكفيك حوالي 28 غسلة."] },
+{ id: 32, cat: "clean", name: "جل الغسيل برائحة التانجو أو دوف", price: 115,
+  desc: "رائحة التانجو المنعشة.",
+  features: ["رغوة معتدلة مناسبة لكل أنواع الغسالات", "رائحة تانجو منعشة تدوم بعد ما ينشف الغسيل", "ناعم على الأقمشة ويحافظ عليها"],
+  usage: ["للغسالة الأوتوماتيك: ضيفي نصف كباية (50 مل) في درج الغسيل.", "للغسالة العادية: استخدمي نصف كباية مع كل 7 كيلو غسيل.", "للبقع الصعبة: حطي نقطة مباشرة على البقعة قبل الغسيل."],
+  options: ["تانجو", "دوف"] },
+{ id: 33, cat: "clean", name: "ملمع الخشب", price: 105, size: "250 مل",
+  desc: "للخشب والجلود والرخام.",
+  features: ["يحتوي على مادة طاردة للأتربة", "نقطة صغيرة تكفي مساحة كبيرة", "يدوم فترة طويلة بلمعة قوية"],
+  usage: ["ضيفي نقطة صغيرة من الملمع على فوطة قطيفة أو قطنية.", "امسحي الخشب أو الجلد أو الرخام بحركات دائرية."] },
+{ id: 34, cat: "clean", name: "ملمع الزجاج", price: 75,
+  desc: "مثالي للشبابيك والمرايات والكريستال والنجف.",
+  features: ["يزيل الأتربة والبقع ورواسب الندى بسهولة", "سريع الجفاف بدون أي خطوط أو آثار", "يمنع تراكم الأتربة بخاصية مضادة للشحنات"],
+  usage: ["رُشّي كمية مناسبة على السطح.", "امسحي بفوطة نظيفة وجافة.", "استمتعي باللمعان الفوري."] },
+{ id: 35, cat: "clean", name: "ملمع النحاس", price: 145,
+  desc: "يعيد اللمعان والبريق للتحف والنجف والأدوات النحاسية.",
+  features: ["يعيد اللمعان والبريق للتحف والنجف", "سهل الاستخدام وسريع النتيجة", "يخلي النحاس يبرق كأنه جديد"],
+  usage: ["يُرش على القطعة.", "ثم يُمسح بفوطة ناشفة حتى يعود اللمعان."] },
+{ id: 36, cat: "clean", name: "جل الصحون الكريمي — كيلو", price: 95, size: "كيلو",
+  desc: "يترك الصحون لامعة ونظيفة.",
+  features: ["يقضي على أصعب الدهون بسهولة", "تركيبة كريمية لطيفة تحافظ على نعومة اليدين", "وداعًا للجفاف والتشققات مع كل غسلة"],
+  usage: ["ضعي كمية صغيرة من الجل على إسفنجة مبللة.", "اغسلي الصحون بحركات دائرية لإزالة الدهون.", "اشطفيها بالماء واستمتعي باللمعان والنظافة."] },
+{ id: 37, cat: "clean", name: "مسحوق غسالات الأطباق", price: 185, size: "1 كجم",
+  desc: "تركيبة مركزة لأطباق لامعة.",
+  features: ["تركيبة مركزة تزيل الدهون والطبقة العنيدة من أول غسلة", "آمن للأطباق والأكواب ويحافظ على لمعانها", "يمنع الترسيبات ويطيل عمر الغسالة"],
+  usage: ["أضيفي الكمية المناسبة (20–25 جم) في درج الغسالة.", "شغلي الغسالة على البرنامج المناسب.", "استمتعي بأطباق لامعة وغسالة محمية."] },
+{ id: 38, cat: "clean", name: "بودرة تسليك الأحواض والبلاعات", price: 105,
+  desc: "حبيبات فعالة بتذوب الدهون والانسداد بسرعة ومن غير مجهود.",
+  features: ["تذوب الدهون والانسداد من غير مجهود", "لا سباك ولا مصاريف ولا وجع دماغ", "بلاعات نظيفة وأحواض سالكة من أول مرة"],
+  usage: ["صبي ميّة مغلية في البلاعة وسيبيها تنزل.", "حطي نص كيس بودرة التسليك.", "صبي ميّة مغلية تاني وهتسمعي صوت الفوران."] },
+{ id: 40, cat: "clean", name: "ملمع التابلوه للسيارة", price: 135,
+  desc: "لمعة فخمة وحماية لتابلوه سيارتك.",
+  features: [],
+  usage: ["رشي على قطعة قماش ثم امسحي التابلوه."] },
+
+/* ================= المعطرات ================= */
+{ id: 39, cat: "scent", name: "معطر الجو — البيضة السحرية", price: 105,
+  desc: "ودّعي الروائح الكريهة مع البيضة السحرية.",
+  features: ["تمتص الروائح القوية (البصل، السمك)", "تحافظ على نضارة الطعام لأطول فترة", "تمنع نمو العفن والتعفن", "مثالية للاستخدام في الثلاجة والفريزر"],
+  usage: ["ضعيها في الثلاجة أو الفريزر وهي بتمتص الروائح تلقائيًا."] },
+{ id: 41, cat: "scent", name: "معطر السيارة", price: 135,
+  desc: "عطر فاخر لسيارتك.",
+  features: [],
+  usage: ["رشي داخل السيارة."] },
+{ id: 42, cat: "scent", name: "معطر بيدروم", price: 155, size: "لتر وربع",
+  desc: "رائحة شرقية فاخرة ثابتة تدوم 24 ساعة على الأقل.",
+  features: ["رائحة ثابتة ومنعشة تدوم 24 ساعة على الأقل", "مركز وحليبي متاح لتر وربع", "ميكس فاخر من أجمل العطور الشرقية"],
+  usage: ["خففي المعطر (1 جزء معطر : 3 أجزاء ماء) في بخاخة.", "رشي المفروشات والستائر والسجاد والكنب.", "أو أضيفيه في درج الغسالة مع آخر شطفة للغسيل."] },
+{ id: 43, cat: "scent", name: "معطر باث روم", price: 145,
+  desc: "حمام فريش برائحة فاخرة كأنك في فندق 5 نجوم.",
+  features: ["مستوحى من أرقى برفانات الفنادق والمولات", "مركز وحليبي بتركيبة قوية", "رائحة فاخرة تدوم"],
+  usage: ["خففي المعطر (1 جزء معطر : 3 أجزاء ماء) في بخاخة.", "رشي المفروشات والستائر والسجاد والكنب.", "أو أضيفيه في درج الغسالة مع آخر شطفة للغسيل."] },
+{ id: 44, cat: "scent", name: "معطر سيكريت", price: 155, size: "لتر وربع",
+  desc: "تركيبة حصرية من أرقى العطور الراقية.",
+  features: ["رائحة فاخرة ثابتة تدوم 24 ساعة على الأقل", "مركز وحليبي متاح لتر وربع", "تركيبة حصرية من عطور راقية"],
+  usage: ["خففي المعطر (1 جزء معطر : 3 أجزاء ماء) في بخاخة.", "رشي المفروشات والستائر والسجاد والكنب.", "أو أضيفيه في درج الغسالة مع آخر شطفة للغسيل."] },
+{ id: 45, cat: "scent", name: "معطر برينجو", price: 145, size: "لتر وربع",
+  desc: "إحساس فوري بالانتعاش.",
+  features: ["يمنحك إحساس فوري بالانتعاش", "ريحة نظافة ثابتة تدوم معاك طول اليوم", "مركز وحليبي بتركيبة قوية متاح لتر وربع"],
+  usage: ["خففي المعطر (1 جزء معطر : 3 أجزاء ماء) في بخاخة.", "رشي المفروشات والستائر والسجاد والكنب.", "أو أضيفيه في درج الغسالة مع آخر شطفة للغسيل."] },
+{ id: 46, cat: "scent", name: "معطرات ربع لتر", price: 65, size: "ربع لتر",
+  desc: "تشكيلة روائح تناسب كل الأذواق.",
+  features: ["تشكيلة روائح تناسب كل الأذواق", "ريحة ثابتة ومميزة طول اليوم", "مركز يتخفف 1:3"],
+  usage: ["خففي المعطر بنسبة 1:3 في بخاخة.", "رشي الستاير والسجاد والمفروشات.", "أو ضيفيه في درج الغسالة."],
+  options: ["سيكريت", "برينجو", "سوار", "كعبة", "توت", "بيدروم"] },
+{ id: 47, cat: "scent", name: "معطرات نص لتر (بخاخ)", price: 85, size: "نص لتر",
+  desc: "جاهز للاستخدام بدون أي تخفيف — ريحة فاخرة تدوم طول اليوم.",
+  features: ["جاهز للاستخدام من غير تخفيف", "بخاخ نص لتر", "ريحة فاخرة تدوم طول اليوم"],
+  usage: ["رشي مباشرة من غير تخفيف.", "على المفروشات والستائر والسجاد."],
+  options: ["زيست", "سيليا", "فيولا", "رومانسي", "جلوري", "الفانكوش"] },
+{ id: 48, cat: "scent", name: "معطرات نص لتر (بخاخ) — عود ومسك", price: 85, size: "نص لتر",
+  desc: "جاهز للاستخدام بدون تخفيف بروائح شرقية وعالمية.",
+  features: ["جاهز للاستخدام من غير تخفيف", "بخاخ نص لتر", "ريحة فاخرة تدوم طول اليوم"],
+  usage: ["رشي مباشرة من غير تخفيف.", "على المفروشات والستائر والسجاد."],
+  options: ["عود", "مسك", "نيس", "فيلورا", "أورجانزا", "روزيتا", "العالمي"] },
+{ id: 49, cat: "scent", name: "معطر خام — نصف لتر", price: 95, size: "نص لتر",
+  desc: "معطر خام مركز بيتخفف 1:3 برائحة ثابتة 24 ساعة.",
+  features: ["معطر خام مركز بيتخفف 1:3", "ريحة ثابتة تدوم 24 ساعة على الأقل", "الحجم نص لتر"],
+  usage: ["خففي المعطر بنسبة 1:3 في بخاخة.", "رشي المفروشات والستائر والسجاد.", "أو ضيفيه في درج الغسالة مع آخر شطفة."],
+  options: ["سيكريت", "برينجو"] },
+
+/* ================= التجميل — مارفا ================= */
+{ id: 51, cat: "beauty", name: "سيرم الكولاجين مارفا", price: 165, size: "50 مل",
+  desc: "سيرم مارفا للبشرة بالكولاجين والفيتامينات.",
+  features: ["غني بالكولاجين والفيتامينات لتغذية وحماية كاملة", "يوحد اللون ويعالج حب الشباب", "يعيد ترميم البشرة ويشد التجاعيد"],
+  usage: ["ضعي 3–4 نقاط من السيرم على بشرة نظيفة وجافة.", "دلكي بلطف بحركات دائرية.", "مرتين يوميًا صباحًا ومساءً."] },
+{ id: 52, cat: "beauty", name: "سيرم التساقط مارفا", price: 165, size: "60 مل",
+  desc: "سيرم مارفا للتساقط والإنبات، عبوة عملية 60 مل.",
+  features: ["يعالج تساقط الشعر ويقوي البصيلات", "غني بخلاصة الأعشاب الطبيعية والكولاجين", "يساعد على إنبات الفراغات ويزيد طول وكثافة الشعر"],
+  usage: ["رشي السيرم مباشرة على فروة الرأس مساءً.", "دلكي بأطراف الأصابع 5–10 دقائق.", "استخدميه يوميًا."] },
+{ id: 53, cat: "beauty", name: "سيرم الريتينول مارفا", price: 205, size: "35 مل",
+  desc: "تركيبة ثلاثية ذكية وفعالة بمكونات طبيعية.",
+  features: ["الريتينول: تجديد الخلايا وتقليل الخطوط وتوحيد اللون", "هيالورونيك أسيد: ترطيب عميق ونضارة مستمرة", "دلعي بشرتك بتركيبة ثلاثية ذكية وفعالة"],
+  usage: ["يوضع مساءً على بشرة نظيفة وجافة.", "يُدلك بلطف حتى الامتصاص.", "يُنصح باستخدام واقي شمس صباحًا."] },
+{ id: 54, cat: "beauty", name: "سيرم الريتينول للعين مارفا", price: 265,
+  desc: "العناية الكاملة لمنطقة تحت العين.",
+  features: ["يقلل الانتفاخات والهالات السوداء", "يشد التجاعيد المبكرة ويوحد اللون", "تركيبة آمنة للبشرة الحساسة"],
+  usage: ["ضعي نقطة صغيرة تحت كل عين مساءً.", "دلكي بلطف حتى الامتصاص.", "يُنصح باستخدام واقي شمس صباحًا."] },
+{ id: 55, cat: "beauty", name: "بديل الليزر بي كوين", price: 135,
+  desc: "الحل الطبيعي لتقليل نمو الشعر.",
+  features: ["يقلل نمو الشعر تدريجيًا لحد ما يختفي", "تقدري تستخدميه مع الشفرات بدون ألم", "آمن 100% من الأعشاب الطبيعية"],
+  usage: ["بعد إزالة الشعر رشي السيرم على المنطقة ودلكي.", "مرتين يوميًا باستمرار.", "مع الاستمرارية الشعر بيضعف ويختفي."] },
+{ id: 56, cat: "beauty", name: "كريم اليقطين للشعر مارفا", price: 165,
+  desc: "غني بزيت اليقطين البكر المعصور على البارد.",
+  features: ["يرطب فروة الرأس ويمنح نعومة ومرونة", "يمنع الصلع المبكر ويعالج القشرة", "يقوي الجذور ويعالج التساقط"],
+  usage: ["يوزع على الشعر من الجذور للأطراف.", "مع تدليك خفيف.", "يُترك بدون شطف كـ Leave in."] },
+{ id: 57, cat: "beauty", name: "كريم اليقطين للبشرة مارفا", price: 155, size: "50 مل",
+  desc: "منعم، مغذي، مرطب للبشرة.",
+  features: ["يرمم البشرة ويجدد الخلايا بتقنية النانو لفعالية أسرع", "يضيق المسام ويوحد لون البشرة ويعالج الحبوب ويخفف التصبغات", "يشد التجاعيد ويقلل علامات التقدم في السن"],
+  usage: ["يوضع على بشرة نظيفة وجافة.", "بحركات دائرية خفيفة.", "مرتين يوميًا صباحًا ومساءً."] },
+{ id: 58, cat: "beauty", name: "زيت مارفا بيور", price: 155,
+  desc: "تركيبة فريدة من 32 نوع زيت وأعشاب طبيعية للعناية الشاملة بالشعر.",
+  features: ["يمنح لمعان فوري ويحمي الشعر من الشمس، خفيف وامتصاص سريع", "يمنع التساقط ويملأ الفراغات ويقضي على الهيشان والتقصف", "تطويل الشعر 5–7 سم شهريًا"],
+  usage: ["ضعي كمية مناسبة على فروة الرأس والشعر.", "دلكي 3–5 دقائق.", "اتركيه ساعتين أو طوال الليل ثم اغسليه."] },
+{ id: 59, cat: "beauty", name: "غسول مارفا الرغوي", price: 135, size: "150 مل",
+  desc: "غني بالباثينول وفيتامين B5 وخلاصة شجرة الشاي.",
+  features: ["يزيل الأوساخ والمكياج والدهون الزائدة", "ينظف البشرة بعمق ويعقمها من البكتيريا", "يساعد على التفتيح والانتعاش تدريجيًا"],
+  usage: ["يُستخدم صباحًا ومساءً على بشرة رطبة.", "يُفرك برفق لتكوين رغوة ناعمة.", "ثم يُشطف بالماء الفاتر."] },
+{ id: 60, cat: "beauty", name: "كريم دهن الحية مارفا", price: 125,
+  desc: "تركيبة طبيعية بدون أي كيميائيات، مناسب للأطفال والكبار والرجال.",
+  features: ["ترطيب وتغذية كاملة من الجذور للأطراف", "يمنع التساقط ويعالج الهيشان والتقصف", "ينعم ويفرد الشعر ويزيد طوله بسرعة"],
+  usage: ["يوضع على الشعر بعد الغسل ويوزع جيدًا.", "يُترك 3–4 ساعات تحت غطاء.", "ثم يُغسل لرؤية النتيجة الفورية."] },
+{ id: 61, cat: "beauty", name: "كريم التفتيح الفوري مارفا", price: 150,
+  desc: "6 في 1: تفتيح وترطيب وتغذية وتوحيد لون البشرة.",
+  features: ["تفتيح وترطيب وتغذية وتوحيد لون البشرة في منتج واحد", "يحارب الخطوط الرفيعة ويحمي من أشعة الشمس ويقلل البقع الداكنة", "بالكولاجين وأوميجا 3 وفيتامين C وE وأورجانيك"],
+  usage: ["اغسلي بشرتك بغسول مارفا الأول.", "حطي نقط ودلكي بشرتك.", "استخدميه بالليل."] },
+{ id: 62, cat: "beauty", name: "كريم التنت مارفا", price: 85, size: "30 مل",
+  desc: "مورد خدود طبيعي.",
+  features: ["يمنح لون وردي جميل وجذاب", "أعلى ترطيب مع ثبات طويل المدى", "مكونات طبيعية آمنة ومغذية للبشرة"],
+  usage: ["يوضع على بشرة نظيفة.", "يوزع بالتساوي.", "يمكن إعادة تطبيقه حسب الرغبة."] },
+{ id: 63, cat: "beauty", name: "كريم تكثيف الحواجب مارفا", price: 105,
+  desc: "تغذية قوية لحواجب أكثف.",
+  features: ["تقنية النانو لامتصاص فعال وتغذية أقوى", "تركيبة طبيعية مدعمة بفيتامين E وزيت الخروع وزيت اللوز", "ينشط إنبات الشعر ويزيد كثافته"],
+  usage: ["يوضع على حواجب نظيفة صباحًا ومساءً.", "مع تدليك خفيف لتحفيز النمو."] },
+{ id: 64, cat: "beauty", name: "كريم طارد الناموس مارفا", price: 185, size: "100 مل",
+  desc: "رائحة جميلة ومناسبة لكل الأعمار.",
+  features: ["طارد فعال للناموس ومرطب للبشرة", "آمن للأطفال من أول يوم", "غني بزيت الجوجوبا والنيم والليمون وفيتامين C"],
+  usage: ["يوضع على الجلد المكشوف.", "يوزع بالتساوي.", "مع إعادة الاستخدام عند الحاجة."] },
+{ id: 65, cat: "beauty", name: "كريم العرق مارفا", price: 125,
+  desc: "مكونات طبيعية 100% آمنة للرجال والنساء والأطفال.",
+  features: ["مكونات طبيعية 100%، آمن للرجال والنساء والأطفال", "معطر طبيعي خفيف يناسب كل الأذواق", "يقضي على البكتيريا المسببة للرائحة بدون غلق المسام"],
+  usage: ["يوضع تحت الإبط أو مناطق التعرق يوميًا.", "يدلك بلطف حتى الامتصاص."] },
+{ id: 66, cat: "beauty", name: "بادي باتر مارفا", price: 205,
+  desc: "يرطب، يفتح، ينعم ويعطر في خطوة واحدة.",
+  features: ["ترطيب يعالج جفاف البشرة", "تفتيح وتوحيد لون البشرة بإشراقة وردية", "نعومة مخملية وملمس حريري", "ميكس عطور فرنسية ثابتة وقوية"],
+  usage: ["ضعي كمية مناسبة على البشرة بعد الاستحمام أو عند الحاجة.", "دلكي الجسم بلطف حتى يمتص البادي باتر بالكامل.", "استخدميه يوميًا لأفضل النتائج."] },
+{ id: 67, cat: "beauty", name: "بكيني باتر مارفا", price: 205,
+  desc: "عناية متكاملة للمناطق الحساسة.",
+  features: ["يمنح راحة ونعومة فائقة بأمان تام", "يرطب ويفتح ويوحد لون البشرة", "تركيبة طبيعية من الزيوت والزبدة المغذية"],
+  usage: ["يوضع بعد الاستحمام أو عند الحاجة.", "يدلك بلطف حتى الامتصاص الكامل.", "يوميًا."] },
+{ id: 68, cat: "beauty", name: "صن بلوك مارفا SPF 50", price: 155, size: "70 مل",
+  desc: "حماية SPF 50 من الأشعة الضارة لكل أنواع البشرة.",
+  features: ["يمتص في 8 ثواني وملمسه خفيف من غير لمعة", "غني بمكونات طبيعية يتفتح البشرة ويعالج التصبغات", "بمرطبات طبيعية لبشرة فريش وينفع بديل خفيف للفونديشن"],
+  usage: ["حطي كمية مناسبة على الوش والرقبة قبل الشمس بـ 15–20 دقيقة.", "وزعيه بالتساوي بأطراف الأصابع.", "أعيدي وضعه كل ساعتين مع التعرض المباشر للشمس."] },
+{ id: 69, cat: "beauty", name: "شامبو مارفا", price: 135, size: "250 جم",
+  desc: "تركيبة طبيعية مغذية لكل أنواع الشعر.",
+  features: ["غني بزيوت طبيعية: جوز الهند واللوز والزعتر البري والجوجوبا والألوفيرا", "يحارب القشرة ويمنح لمعان وحيوية", "يغذي الشعر بعمق ويمنع التساقط"],
+  usage: ["يُوضع على شعر مبلل.", "يُدلك لتكوين رغوة.", "ثم يُشطف جيدًا."] },
+{ id: 70, cat: "beauty", name: "بلسم مارفا", price: 135, size: "250 جم",
+  desc: "ترطيب وتغذية طبيعية لكل أنواع الشعر.",
+  features: ["يغذي الشعر ويمنحه نعومة وسهولة في التسريح", "يقلل الهيشان ويقوي البصيلات", "يضيف لمعان وحيوية للشعر"],
+  usage: ["يوضع بعد الشامبو على الشعر.", "يُترك 2–3 دقائق.", "ثم يُشطف جيدًا."] },
+{ id: 71, cat: "beauty", name: "صابونة الشبة الزرقاء مارفا", price: 125, size: "150 جم",
+  desc: "الحل الطبيعي للعرق والتفتيح.",
+  features: ["تشد المسام وتنعم البشرة، مضادة للبكتيريا وآمنة 100% على البشرة الحساسة", "تقلل العرق والروائح الكريهة بشكل طبيعي", "تفتيح سريع للمناطق الحساسة وتحت الإبط"],
+  usage: ["تُستخدم يوميًا على بشرة مبللة.", "تدلك بالرغوة لدقيقة.", "ثم تُشطف جيدًا بالماء الفاتر."] },
+{ id: 72, cat: "beauty", name: "صابونة الذهب مارفا", price: 125, size: "100 جم",
+  desc: "صابونة أورجانيك 100% بزيوت طبيعية.",
+  features: ["تقضي على التجاعيد وحب الشباب، مضادة للبكتيريا والالتهابات", "ترطيب وتغذية وتأخير علامات الشيخوخة", "تفتيح وشد البشرة مع تحفيز الكولاجين"],
+  usage: ["تُستخدم يوميًا على بشرة مبللة.", "ترغى وتدلك بلطف لدقيقة.", "ثم تُشطف بالماء الفاتر."] },
+{ id: 73, cat: "beauty", name: "صابونة لبان الدكر مارفا", price: 125, size: "125 جم",
+  desc: "تفتيح طبيعي وتنظيف عميق وشد للبشرة.",
+  features: ["تنظف المسام وتقلل الحبوب والرؤوس السوداء، خالية من المواد الضارة", "تقلل التجاعيد وتشد البشرة بفضل الكولاجين الطبيعي", "توحد اللون وتعالج التصبغات"],
+  usage: ["افركي لتكوين رغوة ناعمة.", "تدلك على البشرة بلطف لدقيقة.", "ثم تشطف بالماء الفاتر يوميًا."] },
+{ id: 74, cat: "beauty", name: "صابونة الأرز مارفا", price: 125, size: "100 جم",
+  desc: "تفتيح طبيعي وترطيب عميق للبشرة.",
+  features: ["تمنح نعومة وإشراقة واضحة، غنية بمضادات الأكسدة والفيتامينات", "توحد اللون وتفتح البشرة والشفاه الداكنة", "ترطب البشرة الجافة وتزيل الدهون الزائدة"],
+  usage: ["تُستخدم يوميًا على بشرة مبللة.", "ترغى وتُدلك بلطف.", "ثم تُشطف بالماء الفاتر."] },
+{ id: 75, cat: "beauty", name: "صابونة الفحم مارفا", price: 125, size: "100 جم",
+  desc: "تنظيف عميق ونضارة طبيعية.",
+  features: ["توازن الزيوت وتترك البشرة ناعمة ومشرقة، مناسبة للبشرة الدهنية والمختلطة والحساسة", "تقلل حب الشباب والرؤوس السوداء", "تنظف المسام وتمتص الزيوت الزائدة"],
+  usage: ["ترغى وتدلك على بشرة مبللة بلطف.", "ثم تشطف.", "تستخدم يوميًا لبشرة صافية ومتجددة."] },
+{ id: 76, cat: "beauty", name: "سيرم التصفيف بالكيراتين مارفا", price: 155,
+  desc: "لشعر ناعم وقوي ولامع من أول استخدام.",
+  features: ["يمنح مظهر صحي وملمس حريري، مناسب للشعر المعالج بالبروتين", "يغلف الشعر ويحميه من الحرارة والعوامل الخارجية", "يقلل الهيشان والتقصف ويسهل التصفيف"],
+  usage: ["يوضع على الشعر المبلل والجاف من الأطراف حتى منتصف الشعر.", "بدون شطف.", "قبل أو بعد التصفيف."] },
+{ id: 77, cat: "beauty", name: "مخمرية مارفا", price: null, priceNote: "اسألي عن السعر",
+  desc: "لمسة أنوثة فخمة وثابتة تدوم طول اليوم.",
+  features: ["تمنح جاذبية وترطيب خفيف للبشرة", "آمنة على الشعر والجسم", "رائحة ناعمة وفخمة تدوم لساعات"],
+  usage: ["تُوضع نقطة على الشعر أو كمية صغيرة على المعصمين والرقبة.", "تُعاد عند الحاجة."] }
+];
+
+/* حذف المنتجات اللي ملهاش مميزات من العرض اللطيف (التابلوه/معطر السيارة) بيتحط لهم وصف افتراضي */
+PRODUCTS.forEach(p => { if (!p.reviews) p.reviews = []; if (!p.videos) p.videos = []; });
+</script>
+<script>
+(() => {
+  "use strict";
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const money = n => Number(n).toLocaleString("en-US") + " جنيه";
+  const byId = id => PRODUCTS.find(p => p.id === id);
+  const catTitle = k => CATEGORIES.find(c => c.key === k).title;
+
+  /* ---------- حالة السلة ---------- */
+  let cart = [];
+  try { cart = JSON.parse(localStorage.getItem("luster_cart") || "[]").filter(i => byId(i.id)); } catch (e) { cart = []; }
+  const save = () => { try { localStorage.setItem("luster_cart", JSON.stringify(cart)); } catch (e) {} };
+
+  /* ---------- رسم الأقسام ---------- */
+  function cardHTML(p, i) {
+    const priceHTML = p.price ? `${p.price} <small>جنيه</small>` : `<small>${esc(p.priceNote || "اسألي عن السعر")}</small>`;
+    return `<article class="card reveal" style="--d:${(i % 4) * .07}s" data-id="${p.id}">
+      <div class="c-img" data-open="${p.id}">
+        <img src="assets/products/p${p.id}.webp" alt="${esc(p.name)}" loading="lazy" width="548" height="887">
+        ${p.size ? `<span class="c-badge">${esc(p.size)}</span>` : ""}
+      </div>
+      <div class="c-body">
+        <h3 class="c-name" data-open="${p.id}">${esc(p.name)}</h3>
+        <p class="c-desc">${esc(p.desc)}</p>
+        <div class="c-row">
+          <span class="price">${priceHTML}</span>
+          <button class="add" data-add="${p.id}" type="button" aria-label="أضف ${esc(p.name)} للطلب">＋ أضف للطلب</button>
+        </div>
+      </div></article>`;
+  }
+
+  function renderSections(filter = "") {
+    const q = filter.trim();
+    let html = "", total = 0;
+    CATEGORIES.forEach(c => {
+      const list = PRODUCTS.filter(p => p.cat === c.key && (!q || (p.name + " " + p.desc).includes(q)));
+      total += list.length;
+      if (!list.length) return;
+      html += `<section class="sec" id="${c.key}" data-cat="${c.key}">
+        <div class="sec-head reveal"><h2>${c.emoji} ${c.title}</h2><p>${c.sub}</p></div>
+        <div class="grid">${list.map((p, i) => cardHTML(p, i)).join("")}</div></section>`;
+    });
+    $("#sections").innerHTML = html;
+    $("#noResults").hidden = total > 0;
+    observe();
+  }
+
+  /* ---------- ظهور عند التمرير ---------- */
+  let io;
+  function observe() {
+    if (!("IntersectionObserver" in window)) { $$(".reveal").forEach(e => e.classList.add("in")); return; }
+    io = io || new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+    $$(".reveal:not(.in)").forEach(e => io.observe(e));
+  }
+
+  /* ---------- تنبيه ---------- */
+  let tt;
+  function toast(msg) {
+    const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(tt); tt = setTimeout(() => t.classList.remove("show"), 2200);
+  }
+
+  /* ---------- السلة ---------- */
+  const keyOf = (id, opt) => id + "|" + (opt || "");
+  function addToCart(id, qty = 1, opt = "", fromEl) {
+    const k = keyOf(id, opt);
+    const ex = cart.find(i => keyOf(i.id, i.opt) === k);
+    if (ex) ex.qty += qty; else cart.push({ id, qty, opt });
+    save(); renderCart();
+    const b = $("#openCart"); b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump");
+    if (fromEl) fly(fromEl, id);
+    toast("اتضافت للطلب 💗");
+  }
+  function fly(el, id) {
+    try {
+      const r = el.getBoundingClientRect(), t = $("#openCart").getBoundingClientRect();
+      const im = document.createElement("img");
+      im.src = `assets/products/p${id}.webp`; im.className = "fly";
+      im.style.left = r.left + r.width / 2 - 27 + "px"; im.style.top = r.top + r.height / 2 - 27 + "px";
+      document.body.appendChild(im);
+      requestAnimationFrame(() => {
+        im.style.transform = `translate(${t.left + t.width / 2 - r.left - r.width / 2}px,${t.top - r.top}px) scale(.25)`;
+        im.style.opacity = ".2";
+      });
+      setTimeout(() => im.remove(), 850);
+    } catch (e) {}
+  }
+  const lineTotal = i => (byId(i.id).price || 0) * i.qty;
+  const cartTotal = () => cart.reduce((s, i) => s + lineTotal(i), 0);
+
+  function renderCart() {
+    const n = cart.reduce((s, i) => s + i.qty, 0);
+    $("#cartCount").textContent = n;
+    $("#cartEmpty").hidden = cart.length > 0;
+    $("#orderForm").hidden = cart.length === 0;
+    $("#sendOrder").disabled = cart.length === 0;
+    $("#cartList").innerHTML = cart.map((i, idx) => {
+      const p = byId(i.id);
+      return `<div class="l-item">
+        <img src="assets/products/p${p.id}.webp" alt="">
+        <div><b>${esc(p.name)}</b>${i.opt ? `<small>الاختيار: ${esc(i.opt)}</small>` : ""}
+          <div class="l-ctrl"><button type="button" data-dec="${idx}" aria-label="أقل">−</button><span>${i.qty}</span><button type="button" data-inc="${idx}" aria-label="أكثر">+</button><button type="button" class="rm" data-rm="${idx}">حذف</button></div></div>
+        <span class="l-price">${p.price ? money(lineTotal(i)) : "عند السؤال"}</span></div>`;
+    }).join("");
+    const unpriced = cart.some(i => !byId(i.id).price);
+    $("#cartTotal").textContent = money(cartTotal()) + (unpriced ? " + عناصر بدون سعر" : "");
+  }
+
+  function openCart() { $("#drawer").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false"); $("#drawerBg").hidden = false; document.body.style.overflow = "hidden"; }
+  function closeCart() { $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden", "true"); $("#drawerBg").hidden = true; if ($("#modal").hidden) document.body.style.overflow = ""; }
+
+  /* ---------- المودال ---------- */
+  let cur = null, curQty = 1;
+  function openModal(id) {
+    const p = byId(id); cur = p; curQty = 1;
+    $("#mQty").textContent = 1;
+    $("#mImg").src = `assets/products/p${p.id}.webp`; $("#mImg").alt = p.name;
+    $("#mCat").textContent = catTitle(p.cat);
+    $("#mTitle").textContent = p.name;
+    $("#mDesc").textContent = p.desc + (p.size ? ` — الحجم: ${p.size}` : "");
+    $("#mPrice").textContent = p.price ? money(p.price) : (p.priceNote || "اسألي عن السعر");
+    $("#mFeat").innerHTML = (p.features.length ? p.features : ["منتج أصلي من لاستر شوشو حمدي"]).map(f => `<li>${esc(f)}</li>`).join("");
+    $("#mUse").innerHTML = p.usage.map(u => `<li>${esc(u)}</li>`).join("");
+    const ow = $("#mOptWrap");
+    if (p.options && p.options.length) { ow.hidden = false; $("#mOpt").innerHTML = p.options.map(o => `<option>${esc(o)}</option>`).join(""); } else ow.hidden = true;
+    $("#mReviews").innerHTML = p.reviews.length
+      ? p.reviews.map(r => `<div class="rev"><b>${esc(r.name)}</b><span class="st">${"★".repeat(r.stars || 5)}</span><p>${esc(r.text)}</p></div>`).join("")
+      : `<div class="ph">لسه مفيش تقييمات 🌷<br>أول تقييم هيظهر هنا قريب.</div>`;
+    $("#mVideos").innerHTML = p.videos.length
+      ? p.videos.map(v => /\.(mp4|webm)$/i.test(v) ? `<div class="vid"><video controls preload="none" src="${esc(v)}"></video></div>` : `<div class="vid"><iframe src="${esc(v)}" loading="lazy" allowfullscreen title="فيديو ${esc(p.name)}"></iframe></div>`).join("")
+      : `<div class="ph">الفيديوهات هتتضاف هنا قريب 🎬</div>`;
+    $("#modal").hidden = false; document.body.style.overflow = "hidden";
+    $(".modal-box").scrollTop = 0;
+  }
+  function closeModal() { $("#modal").hidden = true; $("#mVideos").innerHTML = ""; if (!$("#drawer").classList.contains("open")) document.body.style.overflow = ""; }
+
+  /* ---------- رسالة الواتساب ---------- */
+  function buildMessage(f) {
+    const lines = cart.map((i, n) => {
+      const p = byId(i.id);
+      const choice = `${i.qty} قطعة${i.opt ? " (" + i.opt + ")" : ""}`;
+      return `${n + 1}) المنتج: ${p.name}\n   الكمية / الاختيار: ${choice}\n   السعر: ${p.price ? money(lineTotal(i)) : "يُحدد عند التأكيد"}`;
+    }).join("\n");
+    const unpriced = cart.some(i => !byId(i.id).price);
+    return [
+      "طلب جديد من الموقع 🛍️",
+      "",
+      lines,
+      "",
+      `السعر الإجمالي: ${money(cartTotal())}${unpriced ? " (+ منتج بدون سعر محدد)" : ""} — بدون الشحن`,
+      "",
+      `الاسم: ${f.name}`,
+      `الموبايل: ${f.phone}`,
+      `العنوان: ${f.gov} — ${f.addr}${f.landmark ? " (علامة مميزة: " + f.landmark + ")" : ""}`,
+      f.note ? `ملاحظات: ${f.note}` : ""
+    ].filter((l, i, a) => !(l === "" && a[i - 1] === "")).join("\n").trim();
+  }
+
+  function sendOrder() {
+    const form = $("#orderForm"), err = $("#formErr");
+    const g = n => form.elements[n].value.trim();
+    const f = { name: g("name"), phone: g("phone"), gov: g("gov"), addr: g("addr"), landmark: g("landmark"), note: g("note") };
+    $$("input,select,textarea", form).forEach(e => e.classList.remove("bad"));
+    const bad = [];
+    if (f.name.length < 3) bad.push("name");
+    const digits = f.phone.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/\D/g, "");
+    if (!/^(0|20)?1[0125]\d{8}$/.test(digits)) bad.push("phone");
+    if (!f.gov) bad.push("gov");
+    if (f.addr.length < 8) bad.push("addr");
+    if (bad.length) {
+      bad.forEach(n => form.elements[n].classList.add("bad"));
+      err.textContent = "من فضلك كملي البيانات المطلوبة بشكل صحيح (الاسم، موبايل مصري، المحافظة، والعنوان بالتفصيل).";
+      err.hidden = false; form.elements[bad[0]].focus(); return;
+    }
+    err.hidden = true;
+    f.phone = digits;
+    const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(buildMessage(f))}`;
+    window.open(url, "_blank", "noopener");
+    toast("جاري فتح الواتساب لإرسال طلبك 💌");
+  }
+
+  /* ---------- أحداث ---------- */
+  document.addEventListener("click", e => {
+    const t = e.target;
+    const add = t.closest("[data-add]");
+    if (add) {
+      const p = byId(+add.dataset.add);
+      if (p.options && p.options.length) { openModal(p.id); toast("اختاري الريحة الأول 🌸"); return; }
+      addToCart(p.id, 1, "", add.closest(".card").querySelector("img"));
+      add.classList.add("done"); add.textContent = "✓ اتضاف"; setTimeout(() => { add.classList.remove("done"); add.textContent = "＋ أضف للطلب"; }, 1400);
+      return;
+    }
+    const op = t.closest("[data-open]"); if (op) return openModal(+op.dataset.open);
+    if (t.closest("[data-close]")) return closeModal();
+    if (t.closest("[data-lclose]") || t.id === "lightbox") { $("#lightbox").hidden = true; return; }
+    const inc = t.closest("[data-inc]"), dec = t.closest("[data-dec]"), rm = t.closest("[data-rm]");
+    if (inc) { cart[+inc.dataset.inc].qty++; save(); renderCart(); }
+    if (dec) { const i = cart[+dec.dataset.dec]; i.qty = Math.max(1, i.qty - 1); save(); renderCart(); }
+    if (rm) { cart.splice(+rm.dataset.rm, 1); save(); renderCart(); }
+    if (t.closest("#nav a")) $("#nav").classList.remove("open");
+  });
+  $("#openCart").onclick = openCart;
+  $("#closeCart").onclick = closeCart;
+  $("#drawerBg").onclick = closeCart;
+  $("#burger").onclick = () => $("#nav").classList.toggle("open");
+  $("#mPlus").onclick = () => $("#mQty").textContent = ++curQty;
+  $("#mMinus").onclick = () => $("#mQty").textContent = curQty = Math.max(1, curQty - 1);
+  $("#mAdd").onclick = () => {
+    const opt = cur.options && cur.options.length ? $("#mOpt").value : "";
+    addToCart(cur.id, curQty, opt, $("#mImg"));
+    closeModal();
+  };
+  $("#mCardBtn").onclick = () => { $("#lbImg").src = `assets/cards/p${cur.id}.webp`; $("#lightbox").hidden = false; };
+  $("#sendOrder").onclick = sendOrder;
+  $("#search").addEventListener("input", e => renderSections(e.target.value));
+  document.addEventListener("keydown", e => {
+    if (e.key !== "Escape") return;
+    if (!$("#lightbox").hidden) $("#lightbox").hidden = true;
+    else if (!$("#modal").hidden) closeModal();
+    else closeCart();
+  });
+  window.addEventListener("scroll", () => $("#top").classList.toggle("scrolled", scrollY > 20), { passive: true });
+
+  /* ---------- تهيئة ---------- */
+  const gs = $("select[name=gov]");
+  CONFIG.governorates.forEach(g => gs.insertAdjacentHTML("beforeend", `<option>${g}</option>`));
+  $("#polShip").textContent = CONFIG.policies.shipping;
+  $("#polReturn").textContent = CONFIG.policies.returns;
+  $("#polPay").textContent = CONFIG.policies.payment;
+  const wa = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("أهلاً لاستر شوشو حمدي، عايزة أستفسر عن منتجات 🌸")}`;
+  $("#footWa").href = wa; $("#waFloat").href = wa;
+  $("#yr").textContent = new Date().getFullYear();
+  CATEGORIES.forEach(c => { const el = $("#n-" + c.key); if (el) el.textContent = PRODUCTS.filter(p => p.cat === c.key).length + " منتج"; });
+
+  // فقاعات
+  const bw = $("#bubbles");
+  for (let i = 0; i < 14; i++) {
+    const b = document.createElement("i"), s = 14 + Math.random() * 40;
+    b.style.cssText = `width:${s}px;height:${s}px;left:${Math.random() * 100}%;animation-duration:${14 + Math.random() * 18}s;animation-delay:${-Math.random() * 20}s;--dx:${(Math.random() - .5) * 120}px`;
+    bw.appendChild(b);
+  }
+
+  renderSections(); renderCart(); observe();
+})();
+</script>
+</body>
+</html>
